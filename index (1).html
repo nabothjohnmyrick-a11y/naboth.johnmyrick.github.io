@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>John Myrick Sanchez, Video Editor</title>
+<meta name="claude:search" content="Video editor portfolio website with a red, black and white design. Visitors can browse services, play sample video projects, read short editing blogs and find contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:dark}
+body{background:#000;color:#fff;font:1rem/1.65 Archivo,system-ui,sans-serif}
+.in{max-width:920px;margin:auto;padding:0 22px}
+header{padding:72px 0 56px;border-bottom:10px solid #e10600}
+h1{font-size:clamp(2.8rem,11vw,6.5rem);font-weight:900;line-height:.95}
+.role{font-size:1.3rem;font-weight:600;margin:18px 0 26px}
+.btn{display:inline-block;background:#e10600;color:#fff;padding:12px 22px;text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+.btn.alt{background:#fff;color:#000}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+a{color:#fff;overflow-wrap:anywhere}
+section{padding:52px 0;border-bottom:1px solid #444}
+h2{font-size:2rem;font-weight:900;margin-bottom:18px;line-height:1.1}
+h3{margin-bottom:8px;border-left:6px solid #e10600;padding-left:10px}
+p{max-width:68ch}
+ul{padding-left:20px}
+li::marker{color:#e10600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px}
+.light{background:#fff;color:#000}
+footer{padding:52px 0 64px}
+.folder{display:block;background:#e10600;padding:26px 18px;border-radius:0 8px 8px 8px;margin-top:16px;position:relative;text-decoration:none;font-weight:600}
+.folder:before{content:"";position:absolute;left:0;top:-16px;width:45%;height:16px;background:#e10600;border-radius:8px 8px 0 0}
+.folder span{display:block;font-weight:400}
+nav{position:sticky;top:0;z-index:2;background:#000;border-bottom:3px solid #e10600;display:flex;flex-wrap:wrap;justify-content:center}
+nav a{padding:14px 12px;text-decoration:none;font-weight:600}
+nav a.on,nav a:hover{background:#e10600}
+.page{min-height:80vh}
+details{border-top:1px solid #444;padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.15rem;margin-bottom:6px}
+video,img{max-width:100%;display:block}
+summary.folder{width:min(280px,100%);margin:28px 0 14px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:12px 0 30px;align-items:start}
+video{width:100%;max-height:70vh;background:#111}
+figcaption{padding-top:6px;font-weight:600}
+.flow span{display:inline-block;border-bottom:5px solid #e10600;margin:0 14px 12px 0;font-weight:600}
+.bar{height:6px;background:#e10600;animation:play 6s linear infinite;transform-origin:left}
+@keyframes play{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav{top:env(safe-area-inset-top,0px)}
+.drv{display:flex;align-items:center;justify-content:center;aspect-ratio:9/16;max-height:70vh;width:100%;background:#1a1a1a;border:2px solid #e10600;text-decoration:none;font-weight:600}
+iframe.drv{display:block}
+.me{width:min(230px,70%);border:6px solid #e10600;margin-bottom:26px}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#about">About us</a><a href="#blog">Blogs</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="page" id="p-home">
+<header><div class="in">
+<img class="me" src="photo.jpg" alt="John Myrick Sanchez">
+<h1>John Myrick Sanchez</h1>
+<p class="role">Video Editor | Social Media Manager, Philippines</p>
+<a class="btn" href="https://drive.google.com/drive/folders/1f82wsljVzCwiIDjNy48WPlAsWZoE7bHK" target="_blank" rel="noopener">View my work</a>
+<a class="btn alt" href="mailto:naboth.johnmyrick@gmail.com">Email me</a>
+</div></header>
+<div class="bar"></div>
+<section><div class="in"><h2>Featured work</h2><div class="vids"><figure><video controls playsinline preload="none" poster="hairpeps.jpg" src="hairpeps.mp4"></video><figcaption>Hairpeps, AI UGC</figcaption></figure></div></div></section>
+<section><div class="in"><h2>What I make</h2><div class="cols"><div><h3>UGC ads</h3><p>Creator-style ads for products.</p></div><div><h3>Short-form editing</h3><p>Captions, transitions and sound.</p></div><div><h3>AI videos</h3><p>From prompt to finished clip.</p></div></div></div></section>
+<section class="light"><div class="in"><h2>Tools I use</h2><img src="tools.png" alt="CapCut, Canva, ChatGPT, Higgsfield and Google Flow"></div></section>
+<section><div class="in"><h2>How I work</h2><p class="flow"><span>Brief</span><span>Concept</span><span>Edit</span><span>Revision</span><span>Final</span></p><p><a class="btn" href="#contact">Let’s work together</a></p></div></section>
+
+</div>
+<div class="page" id="p-services">
+<section><div class="in">
+<h2>Services</h2>
+<div class="cols"><div><h3>Short-form video editing</h3><p>Reels, TikToks and Shorts with captions, transitions and sound.</p></div><div><h3>UGC ad editing</h3><p>Creator-style ads that show a product in use.</p></div><div><h3>AI video production</h3><p>Concepts, prompts and scenes turned into AI-generated videos.</p></div><div><h3>Social media management</h3><p>Content planning and posts that stay on brand.</p></div><div><h3>Graphic design</h3><p>Social graphics, promotional posts and marketing materials.</p></div></div>
+</div></section>
+</div>
+<div class="page" id="p-projects">
+<section><div class="in"><h2>PORTFOLIO - VIDEO EDITOR</h2><p>Click a folder to open it.</p><details><summary class="folder">MARKETING ADS</summary><div class="vids"><figure><video controls playsinline preload="none" poster="ads-1.jpg" src="ads-1.mp4"></video><figcaption>AI ADS 1</figcaption></figure><figure><video controls playsinline preload="none" poster="ads-2.jpg" src="ads-2.mp4"></video><figcaption>AI ADS 2</figcaption></figure><figure><video controls playsinline preload="none" poster="ads-3.jpg" src="ads-3.mp4"></video><figcaption>AI ADS 3</figcaption></figure></div></details><details><summary class="folder">AI VIDEO</summary><div class="vids"><figure><a class="drv" data-id="1NyCNjcWWh-pWFcJsPnlE1PlUbwW8Wo6R" href="https://drive.google.com/file/d/1NyCNjcWWh-pWFcJsPnlE1PlUbwW8Wo6R/view" target="_blank" rel="noopener">&#9654; Watch on Drive</a><figcaption>AI ADS 4</figcaption></figure><figure><video controls playsinline preload="none" poster="shopfy.jpg" src="shopfy.mp4"></video><figcaption>SHOPFY</figcaption></figure><figure><video controls playsinline preload="none" poster="boyfriend.jpg" src="boyfriend.mp4"></video><figcaption>My AI Boyfriend Is Jealous</figcaption></figure><figure><video controls playsinline preload="none" poster="hairpeps.jpg" src="hairpeps.mp4"></video><figcaption>hairpeps</figcaption></figure><figure><video controls playsinline preload="none" poster="sample-1.jpg" src="sample-1.mp4"></video><figcaption>15 SAMPLE 1</figcaption></figure><figure><video controls playsinline preload="none" poster="sample-2.jpg" src="sample-2.mp4"></video><figcaption>15 SAMPLE 2</figcaption></figure><figure><video controls playsinline preload="none" poster="30-sec.jpg" src="30-sec.mp4"></video><figcaption>30 SEC</figcaption></figure></div></details><details><summary class="folder">NOT AI</summary><div class="vids"><figure><video controls playsinline preload="none" poster="mashup.jpg" src="mashup.mp4"></video><figcaption>2. Talking Head Mash-Up</figcaption></figure><figure><video controls playsinline preload="none" poster="ek334-1.jpg" src="ek334-1.mp4"></video><figcaption>EK334#1</figcaption></figure><figure><video controls playsinline preload="none" poster="ek334-2.jpg" src="ek334-2.mp4"></video><figcaption>EK334#2</figcaption></figure><figure><video controls playsinline preload="none" poster="ek334-3.jpg" src="ek334-3.mp4"></video><figcaption>EK334#3</figcaption></figure></div></details><p><a class="btn" href="https://drive.google.com/drive/folders/1f82wsljVzCwiIDjNy48WPlAsWZoE7bHK" target="_blank" rel="noopener">Open in Google Drive</a></p><h2>SOCIAL MEDIA MANAGEMENT PORTFOLIO</h2><details><summary class="folder">Social media management</summary><p>Samples coming soon.</p></details></div></section>
+</div>
+<div class="page" id="p-about">
+<section class="light"><div class="in">
+<h2>About me</h2>
+<p>Creative and detail-oriented Video Editor and Social Media Manager with 3–5 years of company employment experience in digital content production. I edit short-form videos, produce UGC ads, design social media content and develop promotional materials for digital campaigns.</p>
+</div></section>
+<section><div class="in">
+<h2>Experience</h2>
+<h3>Video Editor / Social Media Content Creator</h3>
+<p><b>NABOTH</b></p>
+<ul>
+<li>Edited videos for social media and digital marketing campaigns.</li>
+<li>Created UGC-style ads, promotional videos and branded content.</li>
+<li>Designed social media graphics, posts and marketing materials.</li>
+<li>Developed concepts, scripts, scene breakdowns and creative prompts.</li>
+<li>Added captions, transitions, sound effects and music.</li>
+<li>Optimized videos for Instagram, Facebook, TikTok and YouTube in 9:16, 4:5 and 1:1.</li>
+<li>Used AI tools to improve creative workflows.</li>
+</ul>
+</div></section>
+<section><div class="in">
+<h2>Education</h2>
+<p>Central Mindanao University</p>
+</div></section>
+<section><div class="in">
+<h2>Skills</h2>
+<div class="cols">
+<div><h3>Video production</h3><ul><li>Short-form editing</li><li>UGC ad editing</li><li>Promotional videos</li><li>Video storytelling</li><li>Captions and subtitles</li><li>Audio and visual sync</li></ul></div>
+<div><h3>Social media</h3><ul><li>Content creation and planning</li><li>Instagram and Facebook creatives</li><li>Social media graphics</li><li>Campaign materials</li><li>Brand consistency</li></ul></div>
+<div><h3>AI-assisted production</h3><ul><li>AI video generation</li><li>Prompt development</li><li>Content ideation</li><li>Scene development</li></ul></div>
+</div>
+</div></section>
+<section class="light"><div class="in">
+<h2>Tools</h2>
+<div class="cols">
+<p><b>CapCut</b><br>Video editing</p><p><b>Canva</b><br>Graphic design</p><p><b>ChatGPT</b><br>Content and scripts</p><p><b>Higgsfield</b><br>AI video production</p><p><b>Google Flow</b><br>AI video generation</p>
+</div>
+</div></section>
+</div>
+<div class="page" id="p-blog">
+<section><div class="in">
+<h2>Blog</h2>
+<p>Tap a title to read.</p><details><summary>How to hook viewers in the first three seconds</summary><p>Open with the result, a clear problem or a surprising visual. Skip long intros and logo animations. Add a short on-screen line so the point is clear even with the sound off.</p></details><details><summary>Why captions matter for short videos</summary><p>Many people watch with the sound muted. Keep captions short, large and high in contrast, and keep them away from the edges where app buttons cover the screen.</p></details><details><summary>Getting better results from AI video prompts</summary><p>Describe the subject, the action, the camera movement, the lighting and the mood. Change one thing at a time between tries so you know what made the difference.</p></details>
+</div></section>
+</div>
+<div class="page" id="p-contact">
+<section><div class="in">
+<h2>Let’s work together</h2>
+<p><a href="mailto:naboth.johnmyrick@gmail.com">naboth.johnmyrick@gmail.com</a></p>
+<p><a href="tel:09811492110">09811492110</a></p>
+<p><a href="https://www.instagram.com/naboth.johnmyrick/" target="_blank" rel="noopener">Instagram: @naboth.johnmyrick</a></p>
+<p>Facebook: John Myrick Sanchez</p>
+<p>References available upon request.</p>
+</div></section>
+</div>
+</main>
+<script>
+function show(){
+  document.querySelectorAll('video').forEach(v=>v.pause());
+  let k=location.hash.slice(1);
+  if(!document.getElementById('p-'+k))k='home';
+  document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+k);
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+k));
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+if(/[.](github[.]io|pages[.]dev)$/.test(location.hostname))document.querySelectorAll('a.drv').forEach(a=>{
+  const f=document.createElement('iframe');
+  f.className='drv';f.loading='lazy';f.allow='fullscreen';f.title=a.parentNode.textContent;
+  f.src='https://drive.google.com/file/d/'+a.dataset.id+'/preview';
+  a.replaceWith(f);
+});
+</script>
+</body>
+</html>
